@@ -1,0 +1,32 @@
+# Backsight: Video Delay Replay
+
+> Backsight is a video delay (instant replay) camera app for iPhone and iPad. It films every rep and plays it back a few seconds later, so an athlete sees what they just did without anyone touching the phone, and it replays reps in slow motion. On iPhone Duo, the outer screen faces the athlete and shows the delayed video while the coach keeps the controls. It costs $9.99 once on the App Store, with no subscription.
+
+Facts:
+
+- Delay: any from 1 to 60 seconds (5 by default), with presets for 3, 5, 10, 20 and 30 seconds, and a lock so a bump never changes it.
+- Slow motion: Save rep keeps the last 5 to 60 seconds (10 by default) and replays them at half speed. Smooth slow motion films at up to 240 frames a second, on cameras that can.
+- Pause: freeze the delayed video, step frame by frame, and move back through the last minute on a filmstrip to save a rep already watched.
+- Saved reps: play at quarter, half or full speed, then save them to Photos or share them. They're silent, because Backsight never uses the microphone.
+- Hands-free: volume down saves a rep and volume up pauses. On iPhones with Camera Control, press it to save a rep and slide to change the delay.
+- Cameras: front and rear, with zoom. The view can be mirrored, the way dancers like it.
+- iPhone Duo: the outer screen shows the athlete the delayed video and the replays.
+- TV or monitor: shows the athlete view with AirPlay or HDMI, with iOS 27 or later.
+- Works on: iPhone and iPad with iOS 18 or later.
+- Price: $9.99 once, with every feature included. The only in-app purchase is the optional $2.99 Theme Pack, seven color themes and matching app icons. Schools can buy it through Apple School Manager, with a discount on 20 or more copies.
+- Privacy: no account, no ads, no tracking and no server, so it works without Wi-Fi or a signal. Video stays on the device unless the user saves or shares it.
+- Made for: golf, gymnastics, cheer, dance, baseball, softball, tennis, volleyball and lifting; lesson coaches, PE teachers, parents, and athletes practicing alone.
+
+## Pages
+
+- [Backsight](https://davisandn.github.io/): what it does, who it's for, the facts and common questions
+- [Golf](https://davisandn.github.io/golf/): watching a golf swing seconds later, where to put the phone and which delay to use
+- [Gymnastics and cheer](https://davisandn.github.io/gymnastics/): an iPad by the mat, choosing a delay for the walk back, and privacy for young athletes
+- [Dance](https://davisandn.github.io/dance/): a delayed, mirrored view for practicing phrases
+- [Baseball and softball](https://davisandn.github.io/baseball/): slow-motion swing and pitch replays at the cage
+- [Support](https://davisandn.github.io/backsight/): help and contact
+- [Privacy policy](https://davisandn.github.io/backsight/privacy/)
+
+## App Store
+
+- [Backsight: Video Delay Replay](https://apps.apple.com/us/app/backsight-video-delay-replay/id6832079767): $9.99, in Sports
