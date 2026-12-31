@@ -41,6 +41,16 @@ main {
     gap: 16px;
 }
 
+/* On every other page, the icon and name link back to the product page. */
+.brand {
+    display: inline-flex;
+    color: inherit;
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.2;
+    text-decoration: none;
+}
+
 .app-icon {
     width: 64px;
     height: 64px;
@@ -67,11 +77,13 @@ h3 {
 }
 
 p,
-ul {
+ul,
+ol {
     margin: 0.6rem 0;
 }
 
-ul {
+ul,
+ol {
     padding-left: 1.3rem;
 }
 
@@ -114,7 +126,7 @@ footer nav {
     font-size: 0.8rem;
 }
 
-/* The product page */
+/* The product page and the sport pages */
 
 .headline {
     font-size: clamp(1.75rem, 1.2rem + 2.6vw, 2.6rem);
@@ -178,7 +190,7 @@ footer nav {
 }
 
 .shots img,
-.duo img {
+.split img {
     display: block;
     width: 100%;
     height: auto;
@@ -190,7 +202,7 @@ footer nav {
     scroll-snap-align: start;
 }
 
-.duo {
+.split {
     display: grid;
     grid-template-columns: 1fr 220px;
     gap: 32px;
@@ -222,12 +234,12 @@ footer nav {
 }
 
 @media (max-width: 600px) {
-    .duo {
+    .split {
         grid-template-columns: 1fr;
         gap: 20px;
     }
 
-    .duo img {
+    .split img {
         max-width: 240px;
         justify-self: center;
     }
