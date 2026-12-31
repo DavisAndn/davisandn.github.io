@@ -1,6 +1,6 @@
 # Backsight: Video Delay Replay
 
-> Backsight is a video delay (instant replay) camera app for iPhone and iPad. It films every rep and plays it back a few seconds later, so an athlete sees what they just did without anyone touching the phone, and it replays reps in slow motion. On iPhone Duo, the outer screen faces the athlete and shows the delayed video while the coach keeps the controls. It costs $9.99 once on the App Store, with no subscription.
+> Backsight is a free video delay (instant replay) camera app for iPhone and iPad. It films every rep and plays it back a few seconds later, so an athlete sees what they just did without anyone touching the phone, and it replays reps in slow motion. On iPhone Duo, the outer screen faces the athlete and shows the delayed video while the coach keeps the controls. It's free on the App Store, with no subscription.
 
 Facts:
 
@@ -13,7 +13,7 @@ Facts:
 - iPhone Duo: the outer screen shows the athlete the delayed video and the replays.
 - TV or monitor: shows the athlete view with AirPlay or HDMI, with iOS 27 or later.
 - Works on: iPhone and iPad with iOS 18 or later.
-- Price: $9.99 once, with every feature included. The only in-app purchase is the optional $2.99 Theme Pack, seven color themes and matching app icons. Schools can buy it through Apple School Manager, with a discount on 20 or more copies.
+- Price: free, with every feature included. The only in-app purchase is the optional $2.99 Theme Pack, seven color themes and matching app icons. Schools can get it for their devices through Apple School Manager.
 - Privacy: no account, no ads, no tracking and no server, so it works without Wi-Fi or a signal. Video stays on the device unless the user saves or shares it.
 - Made for: golf, gymnastics, cheer, dance, baseball, softball, tennis, volleyball and lifting; lesson coaches, PE teachers, parents, and athletes practicing alone.
 
@@ -29,4 +29,4 @@ Facts:
 
 ## App Store
 
-- [Backsight: Video Delay Replay](https://apps.apple.com/us/app/backsight-video-delay-replay/id6832079767): $9.99, in Sports
+- [Backsight: Video Delay Replay](https://apps.apple.com/us/app/backsight-video-delay-replay/id6832079767): free, in Sports
