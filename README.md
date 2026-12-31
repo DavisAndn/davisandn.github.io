@@ -23,6 +23,8 @@ curl -s -o /dev/null -w '%{http_code}\n' https://api.indexnow.org/indexnow \
 
 A 200 or 202 means it arrived. Google doesn't use IndexNow; it reads `sitemap.xml`.
 
+`google815f8f8c9b229a53.html` proves to Google Search Console who owns the site. Google checks that it's still there, so keep it as it is.
+
 `backsight/images/` holds the captioned App Store screenshots at 600 pixels wide in WebP, `share.jpg`, the 1200 × 630 link preview, and Apple's "Download on the App Store" badge exactly as Apple provides it. Apple's [marketing guidelines](https://developer.apple.com/app-store/marketing/guidelines/) allow one badge per page, at least 40 pixels tall with a quarter of its height clear around it, and ask for the trademark credit line that's in each page's footer.
 
 Plain HTML and CSS, with no build step and no third-party scripts. `.nojekyll` tells GitHub Pages to serve the files as they are.
